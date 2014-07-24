@@ -1,0 +1,15 @@
+databases:
+users
+passwords
+weapons
+skills
+perks
+quirks
+attributes
+characters
+character_details
+inventories
+NPCs
+towns
+CVs
+animals
