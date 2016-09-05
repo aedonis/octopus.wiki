@@ -24,6 +24,7 @@
 - FR2.2 add a chatboard (3rd party)
 
 ## V3.0
+- SD3.1 char background and story
 - FR3.1 permissions based on ownership of characters
 - FR3.2 restrict/lock character
 - FR3.3 pdf export
@@ -39,5 +40,5 @@
 - mobile support
 - import (xml/xls?)
 - comments/suggestions on each character
-
+- animals and property tracking
 
