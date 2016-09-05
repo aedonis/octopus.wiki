@@ -30,6 +30,7 @@
 - FR3.3 pdf export
 
 ## V4.0
+- SD4.1 Initial journal
 - FR4.1 different user roles (admin, contributor)
 - FR4.2 char templates based on archetypes for future use (data setup)
 - FR4.3 char groups - current party, NPCs, bestiary etc.
@@ -41,4 +42,4 @@
 - import (xml/xls?)
 - comments/suggestions on each character
 - animals and property tracking
-
+- journal enhancements
