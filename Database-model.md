@@ -1,5 +1,4 @@
-zatim jenom nastrel, model udelame pozdeji az se dohodneme na tabulkach.
-'@' znamena, ze to bude hodnota ciziho klice
+Tables with columns we need to store; '@' demarks a foreign key
 
 databases:
 * users (userid, login, password, last_logon, last_page, email)
